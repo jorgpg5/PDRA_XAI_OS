@@ -4,7 +4,7 @@ This repository contains the code and data for the paper:
 
 **"Who's Behind the Wheel Matters: Using Feature Ranking Consensus to Evaluate Driver Monitoring Features"**
 
-Submitted in IEEE Open Journal of the Computer Society
+Manuscript submitted in CELL-Patterns
 
 ## Overview
 
