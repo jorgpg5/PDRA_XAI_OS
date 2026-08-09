@@ -50,34 +50,11 @@ The dataset contains 103 takeover events from 33 drivers collected at the Univer
 - shap
 - optuna
 - matplotlib
+- pyarrow
 
 ## Usage
-```python
-# Example: Run the full pipeline
-python main.py
 
-# Or run individual components
-python train_models.py
-python evaluate_features.py
-```
-
-## Project Structure
-```
-├── data/
-│   └── takeover_dataset.csv
-├── models/
-│   ├── xgboost_model.py
-│   ├── catboost_model.py
-│   └── random_forest_model.py
-├── explainability/
-│   ├── shap_analysis.py
-│   └── permutation_importance.py
-├── utils/
-│   └── preprocessing.py
-├── main.py
-├── requirements.txt
-└── README.md
-```
+Run the individual notebooks.
 
 ## Acknowledgements
 
