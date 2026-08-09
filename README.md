@@ -4,7 +4,7 @@ This repository contains the code and data for the paper:
 
 **"Who's Behind the Wheel Matters: Using Feature Ranking Consensus to Evaluate Driver Monitoring Features"**
 
-Manuscript submitted in CELL-Patterns
+Manuscript submitted in PLOS One.
 
 ## Overview
 
@@ -81,7 +81,7 @@ python evaluate_features.py
 
 ## Acknowledgements
 
-This work was undertaken under the QUT Industry Chair in Empathic Machines, in collaboration with and co-funded by industry partner Seeing Machines, and by the Engineering and Physical Sciences Research Council (EPSRC) through an Impact Acceleration Account grant (IAA4176).
+This work was undertaken under the QUT Industry Chair in Empathic Machines, in collaboration with and co-funded by industry partner Seeing Machines Ltd., and by the Engineering and Physical Sciences Research Council (EPSRC) through an Impact Acceleration Account grant (IAA4176).
 
 ## License
 
